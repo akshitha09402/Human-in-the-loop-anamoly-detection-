@@ -1,0 +1,6 @@
+2025-05-24 12:02:19,213 INFO: Starting Network Security Monitoring System [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:222]
+2025-05-24 12:02:20,577 INFO: Starting Network Security Monitoring System [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:222]
+2025-05-24 12:08:16,718 INFO: Client connected [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:204]
+2025-05-24 12:08:17,144 INFO: Loading combined test dataset... [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:53]
+2025-05-24 12:08:17,144 INFO: Started prediction simulation [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:216]
+2025-05-24 12:08:17,329 INFO: Successfully loaded dataset with 91490 records [in C:\Users\hp\Documents\Maanvi_miniproject\dataset\app.py:55]

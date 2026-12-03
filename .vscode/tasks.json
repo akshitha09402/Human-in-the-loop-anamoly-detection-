@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Train classification models",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"cd /d Maanvi_miniproject\\dataset && python train_model.py"
+			],
+			"isBackground": false
+		}
+	]
+}

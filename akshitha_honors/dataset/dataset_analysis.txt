@@ -1,0 +1,17 @@
+=== Dataset Analysis Report ===
+
+1. ML_MATT Dataset
+Training samples: 36904
+Features: Time, CellName, PRBUsageUL, PRBUsageDL, meanThr_DL, meanThr_UL, maxThr_DL, maxThr_UL, meanUE_DL, meanUE_UL, maxUE_DL, maxUE_UL, maxUE_UL+DL, Unusual
+Numeric features: 
+Categorical features: Time, CellName, PRBUsageUL, PRBUsageDL, meanThr_DL, meanThr_UL, maxThr_DL, maxThr_UL, meanUE_DL, meanUE_UL, maxUE_DL, maxUE_UL, maxUE_UL+DL, Unusual
+
+2. UNSW-NB15 Dataset
+Training samples: 175341
+Features: dur, proto, service, state, spkts, dpkts, sbytes, dbytes, rate, sload, dload, sloss, dloss, sinpkt, dinpkt, sjit, djit, swin, stcpb, dtcpb, dwin, tcprtt, synack, ackdat, smean, dmean, trans_depth, response_body_len, ct_src_dport_ltm, ct_dst_sport_ltm, is_ftp_login, ct_ftp_cmd, ct_flw_http_mthd, is_sm_ips_ports, attack_cat, label
+Numeric features: 
+Categorical features: dur, proto, service, state, spkts, dpkts, sbytes, dbytes, rate, sload, dload, sloss, dloss, sinpkt, dinpkt, sjit, djit, swin, stcpb, dtcpb, dwin, tcprtt, synack, ackdat, smean, dmean, trans_depth, response_body_len, ct_src_dport_ltm, ct_dst_sport_ltm, is_ftp_login, ct_ftp_cmd, ct_flw_http_mthd, is_sm_ips_ports, attack_cat, label
+
+3. Common Features
+Number of common features: 0
+Features: 

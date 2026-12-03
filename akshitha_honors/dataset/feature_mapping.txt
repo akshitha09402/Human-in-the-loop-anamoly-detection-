@@ -1,0 +1,21 @@
+=== Feature Mapping Documentation ===
+
+1. Traffic Metrics:
+   - ML_MATT: Throughput metrics (DL/UL), ratios
+   - UNSW: Byte counts, ratios
+
+2. Resource Usage:
+   - ML_MATT: PRB usage metrics
+   - UNSW: Packet statistics
+
+3. Connection State:
+   - ML_MATT: Cell information
+   - UNSW: Protocol, service, state
+
+4. Service Information:
+   - Service Type: The type of network service (HTTP, FTP, DNS, etc.)
+   - Protocol: The network protocol (TCP, UDP, CELLULAR, etc.)
+
+5. Anomaly Detection:
+   - Binary classification (0: Normal, 1: Anomaly)
+   - Source tracking for analysis
